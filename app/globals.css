@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fonts & palette */
+:root { --gold: #FFD700; --rose: #FF007F; --dark: #0D0D0D; }
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background: linear-gradient(180deg,#060606,#0d0d0d); color: #fff; }
+.card { border-radius: 1rem; background: rgba(255,255,255,0.04); padding: 1rem; }
+.btn { padding: .6rem 1rem; border-radius: .75rem; }
+.header-link { color: rgba(255,255,255,0.9); text-decoration: none; }
